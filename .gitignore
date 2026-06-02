@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+*.log
+.env*.local
+.DS_Store
+
+# SQLite db files (each deployment has its own data)
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+
+# Uploaded user content
+public/uploads/*
+!public/uploads/.gitkeep
